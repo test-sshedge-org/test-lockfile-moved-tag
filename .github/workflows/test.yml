@@ -8,7 +8,5 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
       - name: Call tagged action
         uses: test-sshedge-org/test-lockfile-moved-tag@v1
