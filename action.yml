@@ -4,4 +4,4 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo 'Fixture action content version v1'
+      run: echo 'Fixture action content version v2 - TAG WAS MOVED'
