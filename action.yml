@@ -1,0 +1,7 @@
+name: Moved Tag Fixture
+description: Fixture action for lockfile moved-tag detection test
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "Fixture action content version: v1"
