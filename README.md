@@ -1,2 +1,1 @@
-# test-lockfile-moved-tag
-Lockfile Phase 4 test: self-referencing action with a tag that gets force-moved, for ref-moved/--relock/--accept-moved testing
+Fixture repo for lockfile moved-tag testing (Phase 4 item #4).
